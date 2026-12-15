@@ -1,0 +1,6 @@
+{
+  "name": "Chart Truth Checker",
+  "description": "Upload a chart image, optional source CSV, and claim to verify visual accuracy, catch misleading axes or math, and redraw an honest chart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
